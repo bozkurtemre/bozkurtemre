@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="40" viewBox="0 0 960 40" role="img" aria-label="lightsaber divider">
+<style>
+.blade{transform-box:fill-box;transform-origin:0 50%;animation:ign .5s cubic-bezier(.2,.8,.2,1) .2s backwards}
+.glow{animation:hum 2.4s ease-in-out infinite}
+@keyframes ign{from{transform:scaleX(0)}}
+@keyframes hum{50%{opacity:.75}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="g" x="-5%" y="-200%" width="110%" height="500%"><feGaussianBlur stdDeviation="5"/></filter>
+<linearGradient id="hilt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9d9d9"/><stop offset=".5" stop-color="#8a8a8a"/><stop offset="1" stop-color="#3a3a3a"/></linearGradient>
+</defs>
+<g class="blade">
+<rect class="glow" x="96" y="14" width="850" height="12" rx="6" fill="#4bd5ee" filter="url(#g)"/>
+<rect x="96" y="16.5" width="848" height="7" rx="3.5" fill="#bff3ff"/>
+<rect x="96" y="18" width="844" height="4" rx="2" fill="#fff"/>
+</g>
+<rect x="14" y="12" width="84" height="16" rx="2" fill="url(#hilt)"/>
+<rect x="30" y="12" width="4" height="16" fill="#222"/><rect x="38" y="12" width="4" height="16" fill="#222"/><rect x="46" y="12" width="4" height="16" fill="#222"/>
+<rect x="62" y="10" width="10" height="20" rx="1" fill="#f28c28"/>
+<rect x="88" y="10" width="10" height="20" rx="1" fill="#5a5a5a"/>
+<circle cx="80" cy="20" r="2.5" fill="#e33"/>
+</svg>
