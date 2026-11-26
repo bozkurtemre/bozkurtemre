@@ -26,15 +26,4 @@
 | [**graytool**](https://github.com/bozkurtemre/graytool) | Chrome extension that adds configurable action buttons to Graylog log rows. | TypeScript |
 | [**omarchy-dragon-sp11**](https://github.com/bozkurtemre/omarchy-dragon-sp11) | Omarchy on the Surface Pro 11 (Snapdragon X Plus). | Shell |
 
-### `~ ❯ ls ~/stack`
-
-[![Stack](https://skillicons.dev/icons?i=golang,php,ts,java,aws,gcp,cloudflare,linux,arch,postgres,mysql,redis,rabbitmq,elasticsearch,docker,githubactions,neovim&theme=dark&perline=9)](https://skillicons.dev)
-
-### `~ ❯ git stats`
-
-<div align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=bozkurtemre&theme=tokyonight&background=1a1b26&border=414868&border_radius=0&ring=7aa2f7&fire=bb9af7&currStreakNum=c0caf5&sideNums=c0caf5&currStreakLabel=7aa2f7&sideLabels=7aa2f7&dates=565f89">
-  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=bozkurtemre&bg_color=1a1b26&color=c0caf5&title_color=7aa2f7&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&hide_border=true&radius=0&custom_title=~%20%E2%9D%AF%20contributions">
-</div>
-
 <p align="center"><sub><code>~ ❯ exit</code> · tokyo night on omarchy</sub></p>
